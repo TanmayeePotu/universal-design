@@ -1,5 +1,5 @@
 
-/* General styles */
+/* GENERAL STYLES */
 
 * {
     box-sizing: border-box;
@@ -11,9 +11,10 @@ body {
     background-color: #153C2F;
     color: #F3F0E5;
     line-height: 1.6;
+    overflow-wrap: break-word;
 }
 
-h1, h2, p {
+h1, h2, h3, p {
     margin-top: 0;
 }
 
@@ -21,7 +22,24 @@ a {
     color: inherit;
 }
 
-/* Skip navigation */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* SKIP NAVIGATION */
 
 .skip-link {
     position: absolute;
@@ -37,16 +55,17 @@ a {
     top: 10px;
 }
 
-/* Keyboard focus */
+/* KEYBOARD FOCUS */
 
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-    outline: 3px solid #E5A84B;
+    outline: 3px solid #153C2F;
     outline-offset: 4px;
+    box-shadow: 0 0 0 4px white;
 }
 
-/* Header */
+/* HEADER */
 
 header {
     padding: 20px;
@@ -74,44 +93,7 @@ header {
     letter-spacing: 2px;
 }
 
-/* Hero section - mobile first */
-
-.hero {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    padding: 40px 20px 60px;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.hero-text {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.hero h1 {
-    font-size: 3rem;
-    line-height: 1.1;
-    margin-bottom: 25px;
-    max-width: 650px;
-}
-
-.hero p {
-    font-size: 1.1rem;
-    max-width: 500px;
-}
-
-.hero-image img {
-    display: block;
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* Navigation ribbon */
+/* NAVIGATION RIBBON */
 
 .ribbon {
     display: flex;
@@ -135,7 +117,53 @@ header {
     text-decoration: underline;
 }
 
-/* About section */
+.ribbon a[aria-current="page"] {
+    background-color: #153C2F;
+    color: white;
+    text-decoration: underline;
+}
+
+/* HERO SECTION - HOMEPAGE */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    background-color: #DCE7D4;
+    color: #153C2F;
+    padding: 25px;
+    width: 85%;
+    max-width: 1050px;
+    margin: 40px auto;
+    border-radius: 8px;
+}
+
+.hero-text {
+    min-width: 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.hero-image {
+    width: 100%;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+}
+
+/* ABOUT SECTION - HOMEPAGE */
 
 .about {
     max-width: 900px;
@@ -161,12 +189,178 @@ header {
     margin-bottom: 20px;
 }
 
-/* Newsletter section */
+/* EDUCATIONAL PAGES - WHAT, WHY, HOW */
+
+/* Page introduction */
+
+.page-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.intro-text {
+    min-width: 0;
+}
+
+.intro-image {
+    min-width: 0;
+    width: 100%;
+}
+
+.intro-image img {
+    width: 100%;
+}
+
+.page-intro h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.page-intro p {
+    font-size: 1.1rem;
+    max-width: 750px;
+}
+
+/* Dark green content sections */
+
+.content-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+/* Cream background content sections */
+
+.content-section-light {
+    background-color: #F3F0E5;
+    color: #153C2F;
+    padding: 70px 20px;
+}
+
+/* Center content within full-width sections */
+
+.content-width {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Section headings and paragraphs */
+
+.content-section h2,
+.content-section-light h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.content-section p,
+.content-section-light p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Spacing between educational sections */
+
+.content-width > section + section {
+    margin-top: 50px;
+}
+
+/* CARD LAYOUT - POUR, BENEFITS, AND NORMAN */
+
+.card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.content-card {
+    background-color: #DCE7D4;
+    color: #153C2F;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.content-card h3 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.content-section .content-card p,
+.content-section-light .content-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* CODE EXAMPLES - HOW PAGE */
+
+pre {
+    background-color: #153C2F;
+    color: #F3F0E5;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 25px 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+code {
+    font-family: Consolas, monospace;
+    font-size: 0.95rem;
+}
+
+/* ACCESSIBLE TABLE - HOW PAGE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid #153C2F;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #DCE7D4;
+}
+
+td {
+    background-color: #F3F0E5;
+}
+
+/* SOURCES AND REFERENCES */
+
+.sources {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+/* NEWSLETTER SECTION */
 
 .newsletter {
     background-color: #F3F0E5;
     color: #153C2F;
     padding: 70px 20px;
+    text-align: left;
+    margin-bottom: 30px;
 }
 
 .newsletter-content {
@@ -181,6 +375,7 @@ header {
 
 .newsletter p {
     font-size: 1.1rem;
+    margin: 0 0 20px;
 }
 
 .newsletter form {
@@ -217,41 +412,46 @@ header {
     background-color: #285A45;
 }
 
+.newsletter button:disabled {
+    background-color: #555;
+    border-color: #555;
+    cursor: not-allowed;
+}
+
 .newsletter .form-note {
     font-size: 0.85rem;
     margin: 0;
 }
 
-#form-message {
-    font-weight: bold;
-}
-
-/* Footer */
+/* FOOTER */
 
 footer {
-    padding: 30px 20px;
+    padding: 30px 0;
     text-align: center;
     background-color: #102E24;
     color: white;
 }
 
-footer p {
-    margin: 5px;
+footer > p {
+    margin: 5px 20px;
     font-size: 0.9rem;
 }
 
-/* Larger screens */
+/* LARGER SCREENS */
 
 @media (min-width: 768px) {
+
+    /* Header */
 
     header {
         padding: 25px 50px;
     }
 
+    /* Homepage */
+
     .hero {
         flex-direction: row;
-        align-items: center;
-        padding: 70px 50px 100px;
+        padding: 30px;
     }
 
     .hero-text {
@@ -259,15 +459,12 @@ footer p {
     }
 
     .hero-image {
-        flex: 1;
+        flex: 1.5;
+        width: auto;
     }
 
     .hero h1 {
-        font-size: 4.5rem;
-    }
-
-    .hero-image img {
-        height: 480px;
+        font-size: 3.5rem;
     }
 
     .about {
@@ -277,6 +474,39 @@ footer p {
     .about h2 {
         font-size: 3rem;
     }
+
+    /* Educational pages */
+
+    .page-intro {
+        flex-direction: row;
+        padding: 60px 40px;
+    }
+
+    .page-intro h1 {
+        font-size: 3.5rem;
+    }
+
+    .intro-text,
+    .intro-image {
+        flex: 1;
+    }
+
+    .intro-image {
+        max-width: 45%;
+    }
+
+    .content-section,
+    .content-section-light {
+        padding: 90px 40px;
+    }
+
+    /* Cards */
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Newsletter */
 
     .newsletter {
         padding: 90px 40px;
@@ -291,11 +521,26 @@ footer p {
     }
 }
 
-/* Very small screens */
+/* THREE-COLUMN CARDS - WHY PAGE */
+
+@media (min-width: 900px) {
+
+    .three-columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* VERY SMALL SCREENS */
 
 @media (max-width: 500px) {
 
-    .hero h1 {
+    .hero {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .hero h1,
+    .page-intro h1 {
         font-size: 2.5rem;
     }
 

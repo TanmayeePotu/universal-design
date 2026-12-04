@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Design for Accessibility | Access for All</title>
+    <link rel="stylesheet" href="final-project.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">ACCESS FOR ALL.</a>
+            <p>Design Without Barriers</p>
+        </div>
+    </header>
+
+    <nav class="ribbon" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="what.html">WHAT</a>
+        <a href="why.html">WHY</a>
+        <a href="how.html" aria-current="page">HOW</a>
+    </nav>
+
+    <main id="main">
+
+        <section class="page-intro">
+
+            <section class="intro-text">
+                <h1>HOW Can We Design for Accessibility?</h1>
+
+                <p>
+                    Understanding accessibility is important, but
+                    knowing how to apply it is what makes a difference.
+                    Developers can make websites more accessible
+                    through the way they organize content, write HTML,
+                    and design how users interact with a page.
+                </p>
+
+                <p>
+                    Many accessibility improvements do not require
+                    complicated code. Small changes to a website's
+                    structure and design can help make information
+                    easier to access for more people.
+                </p>
+            </section>
+
+            <figure class="intro-image">
+                <img src="images/howimage.jpg"
+                    alt="Someone looking at a monitor screen with the help of assistive technology">
+            </figure>
+
+        </section>
+
+        <!-- Accessible coding techniques -->
+        <section class="content-section-light">
+
+            <div class="content-width">
+
+                <section>
+                    <h2>Start With Semantic HTML</h2>
+
+                    <p>
+                        Semantic HTML means using elements that describe
+                        the purpose of the content they contain.
+                        Instead of using generic elements for everything,
+                        developers can use header, nav, main, section,
+                        and footer to organize a webpage.
+                    </p>
+
+                    <p>
+                        These elements help browsers and assistive
+                        technologies understand the structure of a page.
+                        They also make code easier to organize and maintain.
+                    </p>
+
+                    <h3>Example: Organizing a Webpage</h3>
+
+                    <pre><code>&lt;header&gt;Website Name&lt;/header&gt;
+
+&lt;nav&gt;Navigation Links&lt;/nav&gt;
+
+&lt;main&gt;
+    &lt;h1&gt;Page Title&lt;/h1&gt;
+    &lt;p&gt;Main Content&lt;/p&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;Website Credits&lt;/footer&gt;</code></pre>
+                </section>
+
+                <section>
+                    <h2>Understanding ARIA</h2>
+
+                    <p>
+                        Accessible Rich Internet Applications (ARIA)
+                        is a set of attributes that helps communicate
+                        information about web content to assistive
+                        technologies such as screen readers.
+                    </p>
+
+                    <p>
+                        ARIA can describe the role, state, or
+                        properties of an element. However, developers
+                        should use native HTML whenever possible
+                        because many HTML elements already provide
+                        accessibility information.
+                    </p>
+
+                    <h3>Example: Identifying Navigation</h3>
+
+                    <pre><code>&lt;nav aria-label="Main navigation"&gt;
+    &lt;a href="index.html"&gt;Home&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+
+                    <p>
+                        In this example, aria-label provides a name
+                        for the navigation area. This can help screen
+                        reader users identify its purpose.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Creating Accessible Tables</h2>
+
+                    <p>
+                        HTML tables should be used to organize data
+                        into rows and columns, not to create the
+                        layout of a webpage. Proper table headings
+                        help users understand how information is related.
+                    </p>
+
+                    <p>
+                        The caption element gives the table a title,
+                        while th identifies headings. The scope
+                        attribute can identify whether a heading
+                        applies to a row or column.
+                    </p>
+
+                    <h3>Example: Accessible HTML Table</h3>
+
+                    <pre><code>&lt;table&gt;
+    &lt;caption&gt;Accessibility Features&lt;/caption&gt;
+    &lt;tr&gt;
+        &lt;th scope="col"&gt;Feature&lt;/th&gt;
+        &lt;th scope="col"&gt;Purpose&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th scope="row"&gt;Alt Text&lt;/th&gt;
+        &lt;td&gt;Describes images&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;th scope="row"&gt;Captions&lt;/th&gt;
+        &lt;td&gt;Provides access to audio&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+                    <h3>What the Table Looks Like</h3>
+
+                    <table>
+                        <caption>Accessibility Features</caption>
+
+                        <tr>
+                            <th scope="col">Feature</th>
+                            <th scope="col">Purpose</th>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Alt Text</th>
+                            <td>Describes images</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Captions</th>
+                            <td>Provides access to audio</td>
+                        </tr>
+                    </table>
+
+                    <p>
+                        Developers should use CSS Grid or Flexbox
+                        for page layouts instead of tables.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Images and Alternative Text</h2>
+
+                    <p>
+                        Images can communicate important information,
+                        but not every user can see them. Alternative
+                        text provides a written description of an
+                        image's meaningful content.
+                    </p>
+
+                    <p>
+                        Alt text should describe the information
+                        an image communicates rather than simply
+                        stating that it is a picture. Decorative
+                        images that do not add meaningful information
+                        can use an empty alt attribute.
+                    </p>
+
+                    <h3>Example: Adding Alternative Text</h3>
+
+                    <pre><code>&lt;img src="students.jpg"
+    alt="Students working together on a laptop"&gt;</code></pre>
+                </section>
+
+                <section>
+                    <h2>Keyboard Navigation</h2>
+
+                    <p>
+                        Not everyone uses a mouse to navigate websites.
+                        Some users rely on a keyboard or other
+                        assistive technologies to move between links,
+                        buttons, and forms.
+                    </p>
+
+                    <p>
+                        Developers should make sure interactive
+                        elements can be reached using the Tab key
+                        and activated using appropriate keyboard
+                        controls. A visible focus indicator also
+                        helps users identify where they are on a page.
+                    </p>
+
+                    <h3>Example: Visible Keyboard Focus</h3>
+
+                    <pre><code>a:focus-visible {
+    outline: 3px solid #153C2F;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 4px white;
+}</code></pre>
+
+                    <p>
+                        Skip navigation links can also help keyboard
+                        users move directly to the main content
+                        without going through the navigation menu
+                        on every page.
+                    </p>
+
+                    <h3>Example: Skip Navigation</h3>
+
+                    <pre><code>&lt;a href="#main"&gt;Skip to main content&lt;/a&gt;
+
+&lt;main id="main"&gt;
+    &lt;h1&gt;Main Content&lt;/h1&gt;
+&lt;/main&gt;</code></pre>
+
+                    <p>
+                        Try pressing Tab on this website to see
+                        how keyboard navigation works.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Color Contrast and Responsive Design</h2>
+
+                    <p>
+                        Text should have enough contrast against its
+                        background to make it readable. WCAG Level AA
+                        requires a contrast ratio of at least 4.5:1
+                        for normal text and 3:1 for large text.
+                    </p>
+
+                    <p>
+                        Websites should also be designed to work on
+                        different screen sizes. Using a mobile-first
+                        approach, Flexbox, Grid, and media queries
+                        allows content to adjust to different devices.
+                    </p>
+
+                    <h3>Example: Mobile-First Flexbox</h3>
+
+                    <pre><code>.container {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+}</code></pre>
+
+                    <p>
+                        This allows content to stack vertically on
+                        smaller screens and sit side by side on
+                        larger screens.
+                    </p>
+                </section>
+
+            </div>
+
+        </section>
+
+        <!-- Norman's design principles -->
+        <section class="content-section">
+
+            <h2>Applying Norman's Design Principles</h2>
+
+            <p>
+                Donald Norman's design concepts help explain how
+                people understand and interact with interfaces.
+                These principles can be applied alongside
+                accessibility guidelines to make websites
+                easier to navigate and use.
+            </p>
+
+            <section class="card-container"
+                aria-label="Norman's design principles">
+
+                <section class="content-card">
+                    <h3>Affordances</h3>
+
+                    <p>
+                        Design elements should suggest how they
+                        can be used. For example, a button should
+                        look interactive so users recognize that
+                        they can click or activate it.
+                    </p>
+                </section>
+
+                <section class="content-card">
+                    <h3>Visibility</h3>
+
+                    <p>
+                        Important information and available actions
+                        should be easy to find. Clear navigation
+                        helps users understand what options
+                        are available.
+                    </p>
+                </section>
+
+                <section class="content-card">
+                    <h3>Feedback</h3>
+
+                    <p>
+                        Websites should communicate the results
+                        of user actions. For example, a confirmation
+                        message after submitting a form lets users
+                        know their action was successful.
+                    </p>
+                </section>
+
+                <section class="content-card">
+                    <h3>Constraints</h3>
+
+                    <p>
+                        Constraints can help prevent mistakes.
+                        For example, required form fields can
+                        prevent users from accidentally submitting
+                        incomplete information.
+                    </p>
+                </section>
+
+                <section class="content-card">
+                    <h3>Mapping</h3>
+
+                    <p>
+                        Controls should have a clear relationship
+                        to the actions they perform. For example,
+                        placing a label near its input field
+                        helps users understand what information
+                        belongs there.
+                    </p>
+                </section>
+
+            </section>
+
+            <p>
+                These principles show that accessible design is
+                not only about meeting technical requirements.
+                It also involves creating interfaces that are
+                understandable, predictable, and easy to use.
+            </p>
+
+        </section>
+
+        <section class="content-section-light">
+
+            <div class="content-width">
+
+                <h2>Test Your Website</h2>
+
+                <p>
+                    Accessibility should be tested throughout
+                    development. Developers can use automated
+                    tools to identify potential issues, but
+                    manual testing is also important.
+                </p>
+
+                <p>
+                    Try navigating your website using only a
+                    keyboard, resizing your browser window,
+                    checking color contrast, and testing
+                    with assistive technologies when possible.
+                </p>
+
+                <p>
+                    Tools such as WAVE and the W3C HTML Validator
+                    can help identify problems that should be
+                    reviewed and corrected.
+                </p>
+
+                <ul>
+                    <li>
+                        <a href="https://wave.webaim.org/">
+                            WAVE Accessibility Evaluation Tool
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://validator.w3.org/">
+                            W3C HTML Validator
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://jigsaw.w3.org/css-validator/">
+                            W3C CSS Validator
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://webaim.org/resources/contrastchecker/">
+                            WebAIM Color Contrast Checker
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="sources">
+            <h2>Sources and Further Reading</h2>
+
+            <p>
+                Kramer, Howard.
+                <cite>Universal Design for Digital Media</cite>,
+                Chapters 2 and 3.
+            </p>
+
+            <p>
+                <a href="https://www.lullabot.com/articles/what-heck-aria-beginners-guide-aria-accessibility">
+                    What the Heck Is ARIA? A Beginner's Guide
+                    to ARIA for Accessibility - Lullabot
+                </a>
+            </p>
+
+            <p>
+                <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics">
+                    HTML Table Basics - MDN Web Docs
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.w3.org/WAI/">
+                    W3C Web Accessibility Initiative
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">
+                    WCAG: Understanding Minimum Contrast
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made by Tanmayee Potu | 2026</p>
+        <p>Designed with accessibility in mind.</p>
+    </footer>
+
+</body>
+
+</html>

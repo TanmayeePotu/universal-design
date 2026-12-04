@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Accessibility</title>
-    <link href="final-project.css" rel="stylesheet">
+    <title>Access for All | Home</title>
+    <link rel="stylesheet" href="final-project.css">
 </head>
 
 <body>
@@ -15,32 +16,35 @@
     <header>
         <div class="header-content">
             <a href="index.html" class="logo">ACCESS FOR ALL.</a>
-            <p>DESIGN WITHOUT BARRIERS</p>
+            <p>Design Without Barriers</p>
         </div>
     </header>
+
+    <nav class="ribbon" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">HOME</a>
+        <a href="what.html">WHAT</a>
+        <a href="why.html">WHY</a>
+        <a href="how.html">HOW</a>
+    </nav>
 
     <main id="main">
 
         <section class="hero">
-            <div class="hero-text">
-                <h1>The web is for everyone.</h1>
+            <section class="hero-text">
+                <h1>The web should be made for everyone.</h1>
+
                 <p>
                     Good design doesn't leave people behind.
                     Learn how we can make the internet more
                     accessible, inclusive, and usable for everyone.
                 </p>
-            </div>
+            </section>
 
-            <!-- add a photo here -->
+            <figure class="hero-image">
+                <img src="images/pexels-fauxels-3183150.jpg"
+                    alt="Overhead view of people working around a table with laptops and papers">
+            </figure>
         </section>
-
-
-        <nav class="ribbon" aria-label="Main navigation">
-            <a href="why.html">WHY <span aria-hidden="true">↗</span></a>
-            <a href="what.html">WHAT <span aria-hidden="true">↗</span></a>
-            <a href="how.html">HOW <span aria-hidden="true">↗</span></a>
-        </nav>
-
 
         <section class="about">
             <p class="section-label">OUR PURPOSE</p>
@@ -69,6 +73,9 @@
             </p>
         </section>
 
+    </main>
+
+    <footer>
 
         <section class="newsletter">
             <div class="newsletter-content">
@@ -80,28 +87,22 @@
                     resources, and inspiration.
                 </p>
 
-                <form id="newsletter-form">
+                <form>
                     <label for="email">Email address</label>
 
-                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email"
-                        required>
+                    <input type="email" id="email"
+                        placeholder="you@example.com"
+                        autocomplete="email">
 
-                    <button type="submit">Subscribe</button>
+                    <button type="button" disabled>Subscribe (Demo)</button>
 
                     <p class="form-note">
                         This is a demonstration form for an
-                        educational project. No emails are collected.
+                        educational project. Subscriptions are not available.
                     </p>
-                    <p id="form-message" role="status"></p>
                 </form>
             </div>
         </section>
-
-    </main>
-
-
-
-    <footer>
 
         <p>Made by Tanmayee Potu | 2026</p>
         <p>Designed with accessibility in mind.</p>

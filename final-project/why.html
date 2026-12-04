@@ -6,10 +6,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Why Accessibility Matters | Access for All</title>
-    <link href="final-project.css" rel="stylesheet" >
+    <link rel="stylesheet" href="final-project.css">
 </head>
 
 <body>
+
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
@@ -21,24 +22,205 @@
 
     <nav class="ribbon" aria-label="Main navigation">
         <a href="index.html">HOME</a>
-        <a href="why.html" aria-current="page">WHY</a>
         <a href="what.html">WHAT</a>
+        <a href="why.html" aria-current="page">WHY</a>
         <a href="how.html">HOW</a>
     </nav>
 
-    <main id="main" class="about">
-        <h1>Why Does Accessibility Matter?</h1>
+    <main id="main">
 
-        <p>
-            This page will explore why accessible web design
-            is important and who benefits from universal design.
-        </p>
+        <section class="page-intro">
 
-        <p>More content coming soon!</p>
+            <section class="intro-text">
+                <h1>WHY Does Accessibility Matter?</h1>
+
+                <p>
+                    The internet has become an important part of
+                    everyday life. We use it for education, work,
+                    healthcare, communication, and entertainment.
+                    However, not everyone experiences the web in
+                    the same way, and inaccessible websites can
+                    prevent people from accessing information
+                    and services.
+                </p>
+
+                <p>
+                    Accessibility is about making sure people
+                    have equal opportunities to participate in
+                    the digital world. When developers consider
+                    different abilities and needs, they can
+                    create websites that work for more people.
+                </p>
+            </section>
+
+            <figure class="intro-image">
+                <img src="images/whyitmatters.jpg"
+                    alt="People gathered in a circle">
+            </figure>
+
+        </section>
+
+        <!-- Who benefits section -->
+        <section class="content-section-light">
+
+            <div class="content-width">
+                <h2>Who Benefits From Accessible Design?</h2>
+
+                <p>
+                    Accessibility is often associated with
+                    permanent disabilities, but universal design
+                    recognizes that people's abilities and
+                    circumstances can change. Accessible features
+                    can benefit people in many different situations.
+                </p>
+
+                <section class="card-container three-columns"
+                    aria-label="Examples of accessibility benefits">
+
+                    <section class="content-card">
+                        <h3>Permanent Disabilities</h3>
+
+                        <p>
+                            People with visual, hearing, physical,
+                            or cognitive disabilities may experience
+                            barriers when websites are not designed
+                            with accessibility in mind.
+                        </p>
+
+                        <p>
+                            For example, someone who is blind may
+                            use a screen reader to access website
+                            content, while someone with limited
+                            mobility may navigate using a keyboard.
+                        </p>
+                    </section>
+
+                    <section class="content-card">
+                        <h3>Temporary Limitations</h3>
+
+                        <p>
+                            People may experience temporary
+                            limitations because of injuries,
+                            illnesses, or other circumstances.
+                        </p>
+
+                        <p>
+                            For example, someone with a broken
+                            arm may have difficulty using a mouse
+                            and benefit from keyboard navigation.
+                        </p>
+                    </section>
+
+                    <section class="content-card">
+                        <h3>Situational Limitations</h3>
+
+                        <p>
+                            Accessibility features can also help
+                            people experiencing limitations caused
+                            by their environment.
+                        </p>
+
+                        <p>
+                            For example, captions can help someone
+                            watching a video in a noisy environment,
+                            while readable text can make a website
+                            easier to use in bright sunlight.
+                        </p>
+                    </section>
+
+                </section>
+
+                <section>
+                    <h2>Accessibility Shouldn't Be an Afterthought</h2>
+
+                    <p>
+                        In <cite>Universal Design for Digital Media</cite>,
+                        Howard Kramer explains that universal design
+                        encourages developers to consider accessibility
+                        from the beginning rather than making changes
+                        after a product or website has already been
+                        created.
+                    </p>
+
+                    <p>
+                        For example, creating a separate text-only
+                        website for people using screen readers
+                        might seem like an accessible solution.
+                        However, maintaining two versions of a
+                        website can create problems when information
+                        is not updated consistently.
+                    </p>
+
+                    <p>
+                        Instead, universal design encourages developers
+                        to create one website that can be used by
+                        people with different abilities and needs.
+                        This can make the website easier to maintain
+                        while providing a more inclusive experience.
+                    </p>
+                </section>
+
+                <section>
+                    <h2>Why Should Developers Care?</h2>
+
+                    <p>
+                        Accessibility is not just about meeting
+                        guidelines or avoiding barriers. It is also
+                        about creating better digital experiences.
+                        Clear navigation, readable text, and
+                        accessible controls can improve usability
+                        for many different users.
+                    </p>
+
+                    <p>
+                        Developers have the opportunity to make
+                        accessibility part of their design process.
+                        By considering how different people interact
+                        with technology, they can create websites
+                        that are more inclusive, flexible, and
+                        easier to use.
+                    </p>
+
+                    <p>
+                        Good design should not require people to
+                        adapt to a website. The website should
+                        be designed to accommodate its users.
+                    </p>
+
+                    <p>
+                        Ready to start building accessible websites?
+                        <a href="how.html">Learn how to put these ideas into practice.</a>
+                    </p>
+                </section>
+
+            </div>
+
+        </section>
+
+        <section class="sources">
+            <h2>Sources and Further Reading</h2>
+
+            <p>
+                Kramer, Howard.
+                <cite>Universal Design for Digital Media</cite>,
+                Introduction and Chapter 1.
+            </p>
+
+            <p>
+                <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">
+                    W3C Web Accessibility Initiative:
+                    Introduction to Web Accessibility
+                </a>
+            </p>
+        </section>
+
     </main>
 
     <footer>
         <p>Made by Tanmayee Potu | 2026</p>
+        <p>Designed with accessibility in mind.</p>
     </footer>
+
 </body>
+
 </html>
